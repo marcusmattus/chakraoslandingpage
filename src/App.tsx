@@ -163,7 +163,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0A0E18] text-[#E9ECF5] font-disp selection:bg-[#36D6E7]/25">
+    <div className="min-h-screen bg-[#05030e] text-[#ecebff] font-disp selection:bg-[#9d98fb]/25">
       {viewMode === 'landing' ? (
         <LandingPage
           activeTab={activeTab}
@@ -185,18 +185,18 @@ export default function App() {
         />
       ) : (
         /* Full Screen Mobile View Mode */
-        <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-gradient-to-b from-[#070A12] to-[#0A0E18] relative">
+        <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-gradient-to-b from-[#030209] to-[#05030e] relative">
           {/* View Mode Bar */}
-          <div className="fixed top-4 left-4 z-50 flex items-center gap-2 bg-[#111726]/90 backdrop-blur-md p-1.5 rounded-xl border border-[#1E2535]">
+          <div className="fixed top-4 left-4 z-50 flex items-center gap-2 bg-[#0d0a1f]/90 backdrop-blur-md p-1.5 rounded-xl border border-[#1d1840]">
             <button
               onClick={() => setViewMode('landing')}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono text-[#8A90A6] hover:text-[#E9ECF5] hover:bg-[#0E1420] transition-colors"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono text-[#9a97b8] hover:text-[#ecebff] hover:bg-[#09071a] transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Landing Page</span>
             </button>
-            <div className="w-[1px] h-4 bg-[#1E2535]" />
-            <span className="px-2 text-xs font-mono text-[#36D6E7] font-semibold flex items-center gap-1">
+            <div className="w-[1px] h-4 bg-[#1d1840]" />
+            <span className="px-2 text-xs font-mono text-[#9d98fb] font-semibold flex items-center gap-1">
               <Smartphone className="w-3.5 h-3.5" />
               <span>chakraOS Mobile App</span>
             </span>

@@ -2,17 +2,17 @@
 
 @layer base {
   :root {
-    --field: #0A0E18;
-    --field-2: #070A12;
-    --panel: #111726;
-    --panel-2: #0E1420;
-    --line: #1E2535;
-    --line-2: #2A3346;
-    --ink: #E9ECF5;
-    --mute: #8A90A6;
-    --faint: #565C72;
+    --field: #05030e;
+    --field-2: #030209;
+    --panel: #0d0a1f;
+    --panel-2: #09071a;
+    --line: #1d1840;
+    --line-2: #2a2358;
+    --ink: #ecebff;
+    --mute: #9a97b8;
+    --faint: #5c5880;
 
-    --body: #36D6E7;
+    --body: #9d98fb;
     --journal: #E8B23D;
     --coach: #3DDC97;
     --sound: #A56BFF;
@@ -32,12 +32,43 @@
   body {
     background-color: var(--field);
     color: var(--ink);
-    font-family: 'Outfit', system-ui, sans-serif;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
   }
 }
 
 .font-disp {
-  font-family: 'Outfit', system-ui, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Display: Inter 600, 88px desktop / 40px mobile, tracking -0.045em */
+.display {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+@media (min-width: 720px) {
+  .display { font-size: 88px; }
+}
+
+/* Instrument Serif italic accent words */
+.accent-serif {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+/* Mono / labels: JetBrains Mono 500 11px uppercase, tracking 0.16em */
+.label {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 500;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
 }
 
 .font-mono {
@@ -45,7 +76,7 @@
 }
 
 .font-serif {
-  font-family: 'Lora', Georgia, serif;
+  font-family: 'Instrument Serif', Georgia, serif;
 }
 
 /* Custom glowing & pulse animations */
@@ -85,13 +116,19 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0A0E18;
+  background: #05030e;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1E2535;
+  background: #1d1840;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2A3346;
+  background: #2a2358;
 }
 
+
+/* Hero copy sits under the orb (centre 32svh, radius 0.2 * min(vw, svh), or 0.3 * vw below 720px). */
+.hero-copy { padding-top: calc(32svh + 30vw + 36px); }
+@media (min-width: 720px) {
+  .hero-copy { padding-top: calc(32svh + min(100vw, 100svh) * 0.2 + 56px); }
+}

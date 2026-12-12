@@ -27,14 +27,14 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
   const polygonPointsStr = points.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
 
   return (
-    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#E9ECF5] px-5 pt-4">
+    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#ecebff] px-5 pt-4">
       {/* Profile Header */}
       <div className="flex items-center justify-between mb-4">
         <div>
           <div className="font-mono text-[10px] tracking-[0.2em] text-[#FF5CA8] uppercase mb-0.5">
             YOU · MAGENTA SURFACE
           </div>
-          <h1 className="font-disp font-bold text-2xl text-[#E9ECF5]">
+          <h1 className="font-disp font-bold text-2xl text-[#ecebff]">
             {profile.handle}
           </h1>
         </div>
@@ -46,18 +46,18 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
       </div>
 
       {/* Aura Sigil Constellation */}
-      <div className="relative p-5 rounded-3xl bg-gradient-to-b from-[#111726] to-[#0E1420] border border-[#1E2535] mb-5 flex flex-col items-center justify-center overflow-hidden">
+      <div className="relative p-5 rounded-3xl bg-gradient-to-b from-[#0d0a1f] to-[#09071a] border border-[#1d1840] mb-5 flex flex-col items-center justify-center overflow-hidden">
         <div className="absolute top-0 right-0 w-40 h-40 bg-[#FF5CA8]/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="font-mono text-[10px] tracking-widest text-[#8A90A6] uppercase mb-2">
+        <div className="font-mono text-[10px] tracking-widest text-[#9a97b8] uppercase mb-2">
           THE AURA SIGIL · FIELD SHAPE
         </div>
 
         <div className="relative w-60 h-60 flex items-center justify-center">
           <svg viewBox="0 0 240 240" className="w-full h-full drop-shadow-[0_0_20px_rgba(255,92,168,0.3)]">
             {/* Guide Circles */}
-            <circle cx={cx} cy={cy} r={R} fill="none" stroke="#1E2535" strokeWidth="1" />
-            <circle cx={cx} cy={cy} r={R * 0.5} fill="none" stroke="#161C2B" strokeWidth="1" />
+            <circle cx={cx} cy={cy} r={R} fill="none" stroke="#1d1840" strokeWidth="1" />
+            <circle cx={cx} cy={cy} r={R * 0.5} fill="none" stroke="#151133" strokeWidth="1" />
 
             {/* Radial Spoke Lines */}
             {chakras.map((_, i) => {
@@ -69,7 +69,7 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
                   y1={cy}
                   x2={cx + Math.cos(angle) * R}
                   y2={cy + Math.sin(angle) * R}
-                  stroke="#161C2B"
+                  stroke="#151133"
                   strokeWidth="1"
                 />
               );
@@ -100,15 +100,15 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
           </svg>
         </div>
 
-        <div className="font-mono text-[10px] text-[#8A90A6] mt-1 text-center">
+        <div className="font-mono text-[10px] text-[#9a97b8] mt-1 text-center">
           RADIAL CONSTELLATION DRAWN FROM YOUR 9 ENERGETIC NODES
         </div>
       </div>
 
       {/* Stats Cards Grid */}
       <div className="grid grid-cols-3 gap-2.5 mb-5">
-        <div className="p-3 rounded-xl bg-[#0E1420] border border-[#1E2535] text-center">
-          <div className="font-mono text-[9px] tracking-widest text-[#8A90A6] uppercase">
+        <div className="p-3 rounded-xl bg-[#09071a] border border-[#1d1840] text-center">
+          <div className="font-mono text-[9px] tracking-widest text-[#9a97b8] uppercase">
             XP TOTAL
           </div>
           <div className="font-disp font-bold text-lg text-[#FF5CA8] mt-0.5">
@@ -119,44 +119,44 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
           </div>
         </div>
 
-        <div className="p-3 rounded-xl bg-[#0E1420] border border-[#1E2535] text-center">
-          <div className="font-mono text-[9px] tracking-widest text-[#8A90A6] uppercase">
+        <div className="p-3 rounded-xl bg-[#09071a] border border-[#1d1840] text-center">
+          <div className="font-mono text-[9px] tracking-widest text-[#9a97b8] uppercase">
             STREAK
           </div>
           <div className="font-disp font-bold text-lg text-[#E8B23D] mt-0.5 flex items-center justify-center gap-1">
             <Flame className="w-4 h-4 fill-current" />
             <span>{profile.streakDays}d</span>
           </div>
-          <div className="font-mono text-[9px] text-[#8A90A6]">
+          <div className="font-mono text-[9px] text-[#9a97b8]">
             ACTIVE
           </div>
         </div>
 
-        <div className="p-3 rounded-xl bg-[#0E1420] border border-[#1E2535] text-center">
-          <div className="font-mono text-[9px] tracking-widest text-[#8A90A6] uppercase">
+        <div className="p-3 rounded-xl bg-[#09071a] border border-[#1d1840] text-center">
+          <div className="font-mono text-[9px] tracking-widest text-[#9a97b8] uppercase">
             LEVEL
           </div>
-          <div className="font-disp font-bold text-lg text-[#36D6E7] mt-0.5">
+          <div className="font-disp font-bold text-lg text-[#9d98fb] mt-0.5">
             {profile.level}
           </div>
-          <div className="font-mono text-[9px] text-[#36D6E7]">
+          <div className="font-mono text-[9px] text-[#9d98fb]">
             INITIATE
           </div>
         </div>
       </div>
 
       {/* 30-Day Intention Card */}
-      <div className="p-4 rounded-2xl bg-[#111726] border border-[#1E2535] mb-5">
-        <div className="flex items-center justify-between font-mono text-[10px] tracking-widest text-[#8A90A6] uppercase mb-2">
+      <div className="p-4 rounded-2xl bg-[#0d0a1f] border border-[#1d1840] mb-5">
+        <div className="flex items-center justify-between font-mono text-[10px] tracking-widest text-[#9a97b8] uppercase mb-2">
           <span>30-DAY INTENTION · DAY {profile.intentionDay}</span>
           <span className="text-[#FF5CA8]">{profile.totalIntentionDays - profile.intentionDay} DAYS LEFT</span>
         </div>
 
-        <blockquote className="font-serif italic text-base text-[#E9ECF5] leading-relaxed mb-3">
+        <blockquote className="font-serif italic text-base text-[#ecebff] leading-relaxed mb-3">
           "{profile.intention}"
         </blockquote>
 
-        <div className="w-full bg-[#0E1420] h-1.5 rounded-full overflow-hidden border border-[#1E2535]">
+        <div className="w-full bg-[#09071a] h-1.5 rounded-full overflow-hidden border border-[#1d1840]">
           <div
             className="bg-[#FF5CA8] h-full"
             style={{ width: `${(profile.intentionDay / profile.totalIntentionDays) * 100}%` }}
@@ -165,8 +165,8 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
       </div>
 
       {/* Breakthroughs */}
-      <div className="p-4 rounded-2xl bg-[#0E1420] border border-[#1E2535]">
-        <div className="flex items-center gap-2 font-mono text-[10px] tracking-widest text-[#8A90A6] uppercase mb-3">
+      <div className="p-4 rounded-2xl bg-[#09071a] border border-[#1d1840]">
+        <div className="flex items-center gap-2 font-mono text-[10px] tracking-widest text-[#9a97b8] uppercase mb-3">
           <Sparkles className="w-3.5 h-3.5 text-[#FF5CA8]" />
           <span>BREAKTHROUGHS · ORACLE LOG</span>
         </div>
@@ -175,13 +175,13 @@ export const YouScreen: React.FC<YouScreenProps> = ({ chakras, profile }) => {
           {profile.breakthroughs.map((b) => (
             <div
               key={b.id}
-              className="flex items-center justify-between font-mono text-xs p-2.5 rounded-xl bg-[#0A0E18] border border-[#1E2535]"
+              className="flex items-center justify-between font-mono text-xs p-2.5 rounded-xl bg-[#05030e] border border-[#1d1840]"
             >
-              <div className="flex items-center gap-2 text-[#E9ECF5]">
+              <div className="flex items-center gap-2 text-[#ecebff]">
                 <CheckCircle className="w-3.5 h-3.5 text-[#3DDC97]" />
                 <span>{b.label}</span>
               </div>
-              <span className="text-[10px] text-[#565C72]">{b.date}</span>
+              <span className="text-[10px] text-[#5c5880]">{b.date}</span>
             </div>
           ))}
         </div>
