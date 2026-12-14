@@ -92,16 +92,16 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
   };
 
   return (
-    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#E9ECF5] px-5 pt-4">
+    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#ecebff] px-5 pt-4">
       {/* Header */}
       <div className="mb-4">
         <div className="font-mono text-[10px] tracking-[0.2em] text-[#A56BFF] uppercase mb-1">
           SOUND · SOLFEGGIO PLAYER
         </div>
-        <h1 className="font-disp font-bold text-2xl text-[#E9ECF5]">
+        <h1 className="font-disp font-bold text-2xl text-[#ecebff]">
           Session 03 · {currentChakra.name} Restoration
         </h1>
-        <p className="font-mono text-xs text-[#8A90A6]">
+        <p className="font-mono text-xs text-[#9a97b8]">
           {currentChakra.solfeggioHz} Hz pure tone + 8 Hz alpha binaural weave.
         </p>
       </div>
@@ -117,7 +117,7 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
               cy="100"
               r="85"
               fill="none"
-              stroke="#1E2535"
+              stroke="#1d1840"
               strokeWidth="1"
             />
             {/* Mid Ring */}
@@ -151,11 +151,11 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
               style={{ color: currentChakra.color }}
             >
               {currentChakra.solfeggioHz}
-              <span className="text-xs font-mono font-normal text-[#8A90A6]">
+              <span className="text-xs font-mono font-normal text-[#9a97b8]">
                 Hz
               </span>
             </div>
-            <div className="font-mono text-[10px] tracking-widest text-[#8A90A6] uppercase mt-1">
+            <div className="font-mono text-[10px] tracking-widest text-[#9a97b8] uppercase mt-1">
               {currentChakra.bija} · {currentChakra.name}
             </div>
           </div>
@@ -163,19 +163,19 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
       </div>
 
       {/* Track info & Chips */}
-      <div className="bg-[#111726] border border-[#1E2535] rounded-2xl p-4 mb-4 text-center">
-        <div className="font-mono text-[10px] tracking-widest text-[#8A90A6] uppercase mb-2">
+      <div className="bg-[#0d0a1f] border border-[#1d1840] rounded-2xl p-4 mb-4 text-center">
+        <div className="font-mono text-[10px] tracking-widest text-[#9a97b8] uppercase mb-2">
           {currentChakra.solfeggioHz} HZ · LOW DRONE · ALPHA 8 HZ
         </div>
 
         <div className="flex justify-center gap-1.5 flex-wrap">
-          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#0A0E18] border border-[#1E2535] text-[#A56BFF]">
+          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#05030e] border border-[#1d1840] text-[#A56BFF]">
             {currentChakra.name}
           </span>
-          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#0A0E18] border border-[#1E2535] text-[#3DDC97]">
+          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#05030e] border border-[#1d1840] text-[#3DDC97]">
             RESTORATIVE
           </span>
-          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#0A0E18] border border-[#1E2535] text-[#36D6E7]">
+          <span className="font-mono text-[9px] uppercase px-2.5 py-1 rounded-lg bg-[#05030e] border border-[#1d1840] text-[#9d98fb]">
             SOLFEGGIO
           </span>
         </div>
@@ -192,16 +192,16 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
       )}
 
       {/* Scrubber & Controls */}
-      <div className="p-4 rounded-2xl bg-[#0E1420] border border-[#1E2535]">
+      <div className="p-4 rounded-2xl bg-[#09071a] border border-[#1d1840]">
         {/* Scrubber */}
         <div className="mb-3">
-          <div className="w-full bg-[#1E2535] h-1.5 rounded-full overflow-hidden">
+          <div className="w-full bg-[#1d1840] h-1.5 rounded-full overflow-hidden">
             <div
               className="bg-[#A56BFF] h-full transition-all duration-300"
               style={{ width: `${(elapsed / durationSec) * 100}%` }}
             />
           </div>
-          <div className="flex justify-between font-mono text-[10px] text-[#8A90A6] mt-1.5">
+          <div className="flex justify-between font-mono text-[10px] text-[#9a97b8] mt-1.5">
             <span>{formatTime(elapsed)}</span>
             <span>-{formatTime(durationSec - elapsed)}</span>
           </div>
@@ -211,14 +211,14 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
         <div className="flex items-center justify-center gap-6">
           <button
             onClick={() => setElapsed(0)}
-            className="p-2 text-[#8A90A6] hover:text-[#E9ECF5]"
+            className="p-2 text-[#9a97b8] hover:text-[#ecebff]"
           >
             <SkipBack className="w-5 h-5" />
           </button>
 
           <button
             onClick={toggleAudio}
-            className="w-14 h-14 rounded-2xl bg-[#A56BFF] text-[#0A0E18] flex items-center justify-center shadow-lg hover:bg-[#A56BFF]/90 transition-transform active:scale-95"
+            className="w-14 h-14 rounded-2xl bg-[#A56BFF] text-[#05030e] flex items-center justify-center shadow-lg hover:bg-[#A56BFF]/90 transition-transform active:scale-95"
           >
             {isPlaying ? (
               <Pause className="w-6 h-6 fill-current" />
@@ -229,7 +229,7 @@ export const SoundScreen: React.FC<SoundScreenProps> = ({
 
           <button
             onClick={() => setIsMuted(!isMuted)}
-            className="p-2 text-[#8A90A6] hover:text-[#E9ECF5]"
+            className="p-2 text-[#9a97b8] hover:text-[#ecebff]"
           >
             {isMuted ? <VolumeX className="w-5 h-5 text-[#FF4D5E]" /> : <Volume2 className="w-5 h-5" />}
           </button>

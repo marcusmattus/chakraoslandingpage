@@ -20,32 +20,32 @@ export const BodyScreen: React.FC<BodyScreenProps> = ({
   isSyncing,
 }) => {
   return (
-    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#E9ECF5]">
+    <div className="flex flex-col h-full overflow-y-auto pb-24 text-[#ecebff]">
       {/* Header */}
-      <div className="flex items-center justify-between px-5 pt-4 pb-2 border-b border-[#1E2535]">
+      <div className="flex items-center justify-between px-5 pt-4 pb-2 border-b border-[#1d1840]">
         <div>
-          <div className="font-mono text-[10px] tracking-[0.2em] text-[#8A90A6] uppercase">
+          <div className="font-mono text-[10px] tracking-[0.2em] text-[#9a97b8] uppercase">
             TODAY · TUE / 14 MAY
           </div>
-          <div className="font-disp font-semibold text-lg text-[#E9ECF5]">
+          <div className="font-disp font-semibold text-lg text-[#ecebff]">
             Inner Energy Channel
           </div>
         </div>
 
         <div className="text-right">
-          <div className="font-mono text-[9px] tracking-[0.2em] text-[#8A90A6]">
+          <div className="font-mono text-[9px] tracking-[0.2em] text-[#9a97b8]">
             FIELD INDEX
           </div>
-          <div className="flex items-baseline justify-end gap-1 font-disp font-bold text-2xl text-[#36D6E7]">
+          <div className="flex items-baseline justify-end gap-1 font-disp font-bold text-2xl text-[#9d98fb]">
             <span>{fieldIndex}</span>
-            <span className="text-xs text-[#565C72] font-normal">/100</span>
+            <span className="text-xs text-[#5c5880] font-normal">/100</span>
           </div>
         </div>
       </div>
 
       {/* Syncing Bar if recalculating */}
       {isSyncing && (
-        <div className="bg-[#36D6E7]/10 border-b border-[#36D6E7]/30 px-4 py-1.5 flex items-center justify-center gap-2 text-[#36D6E7] font-mono text-xs animate-pulse">
+        <div className="bg-[#9d98fb]/10 border-b border-[#9d98fb]/30 px-4 py-1.5 flex items-center justify-center gap-2 text-[#9d98fb] font-mono text-xs animate-pulse">
           <RefreshCw className="w-3.5 h-3.5 animate-spin" />
           <span>AWARENESS AGENT RECOMPUTING FIELD HARMONICS...</span>
         </div>
@@ -61,7 +61,7 @@ export const BodyScreen: React.FC<BodyScreenProps> = ({
               d="M100 30 C115 30 125 45 125 60 C125 75 115 85 100 85 C85 85 75 75 75 60 C75 45 85 30 100 30 Z
                  M100 90 C120 95 140 105 155 125 C170 145 180 175 180 200 C180 225 165 245 150 260 C135 275 120 290 120 320 C120 340 145 350 160 360 L40 360 C55 350 80 340 80 320 C80 290 65 275 50 260 C35 245 20 225 20 200 C20 175 30 145 45 125 C60 105 80 95 100 90 Z"
               fill="none"
-              stroke="#36D6E7"
+              stroke="#9d98fb"
               strokeWidth="1.5"
               strokeDasharray="4 4"
             />
@@ -69,7 +69,7 @@ export const BodyScreen: React.FC<BodyScreenProps> = ({
         </div>
 
         {/* Central Channel Glowing Spine Line */}
-        <div className="absolute top-6 bottom-6 left-1/2 -translate-x-1/2 w-[2px] bg-gradient-to-b from-[#EAF0FF] via-[#3DB6FF] via-[#36F5A6] via-[#FFD23D] to-[#C0433A] opacity-40 shadow-[0_0_12px_rgba(54,214,231,0.5)]" />
+        <div className="absolute top-6 bottom-6 left-1/2 -translate-x-1/2 w-[2px] bg-gradient-to-b from-[#EAF0FF] via-[#3DB6FF] via-[#36F5A6] via-[#FFD23D] to-[#C0433A] opacity-40 shadow-[0_0_12px_rgba(157,152,251,0.5)]" />
 
         {/* 9 Nodes Stack */}
         <div className="relative z-10 w-full max-w-[280px] flex flex-col justify-between py-1 h-[370px]">
@@ -110,13 +110,13 @@ export const BodyScreen: React.FC<BodyScreenProps> = ({
                 </div>
 
                 {/* Node Label & Score */}
-                <div className="font-mono text-[10px] tracking-wider text-[#8A90A6] flex items-center gap-1.5 whitespace-nowrap bg-[#0A0E18]/80 px-2 py-0.5 rounded border border-transparent group-hover:border-[#1E2535] group-hover:bg-[#111726]">
-                  <span className="font-medium text-[#E9ECF5] uppercase">
+                <div className="font-mono text-[10px] tracking-wider text-[#9a97b8] flex items-center gap-1.5 whitespace-nowrap bg-[#05030e]/80 px-2 py-0.5 rounded border border-transparent group-hover:border-[#1d1840] group-hover:bg-[#0d0a1f]">
+                  <span className="font-medium text-[#ecebff] uppercase">
                     {node.name}
                   </span>
-                  <span className="text-[#565C72]">·</span>
-                  <span className="text-[#8A90A6]">{node.bija}</span>
-                  <span className="text-[#565C72]">·</span>
+                  <span className="text-[#5c5880]">·</span>
+                  <span className="text-[#9a97b8]">{node.bija}</span>
+                  <span className="text-[#5c5880]">·</span>
                   <span
                     className="font-bold text-[11px]"
                     style={{ color: node.color }}
@@ -131,29 +131,29 @@ export const BodyScreen: React.FC<BodyScreenProps> = ({
       </div>
 
       {/* Today's Observation Card (Oracle Agent) */}
-      <div className="mx-4 mt-2 mb-4 p-4 rounded-2xl bg-gradient-to-b from-[#111726] to-[#0E1420] border border-[#1E2535] relative overflow-hidden shadow-lg">
-        <div className="absolute top-0 right-0 w-32 h-32 bg-[#36D6E7]/5 rounded-full blur-2xl pointer-events-none" />
+      <div className="mx-4 mt-2 mb-4 p-4 rounded-2xl bg-gradient-to-b from-[#0d0a1f] to-[#09071a] border border-[#1d1840] relative overflow-hidden shadow-lg">
+        <div className="absolute top-0 right-0 w-32 h-32 bg-[#9d98fb]/5 rounded-full blur-2xl pointer-events-none" />
 
-        <div className="flex items-center gap-2 mb-2 text-[#36D6E7] font-mono text-[10px] tracking-widest uppercase">
+        <div className="flex items-center gap-2 mb-2 text-[#9d98fb] font-mono text-[10px] tracking-widest uppercase">
           <Sparkles className="w-3.5 h-3.5" />
           <span>TODAY'S OBSERVATION · ORACLE AGENT</span>
         </div>
 
-        <p className="font-serif italic text-sm text-[#E9ECF5] leading-relaxed mb-3">
+        <p className="font-serif italic text-sm text-[#ecebff] leading-relaxed mb-3">
           "{observation.quote}"
         </p>
 
         {/* Action Chips */}
-        <div className="flex flex-wrap gap-2 pt-1 border-t border-[#1E2535]">
+        <div className="flex flex-wrap gap-2 pt-1 border-t border-[#1d1840]">
           {observation.actionChips.map((chip, idx) => (
             <button
               key={idx}
               onClick={() => onNavigateTab(chip.targetTab)}
-              className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-wider uppercase px-2.5 py-1 rounded-lg bg-[#0A0E18] border border-[#2A3346] text-[#8A90A6] hover:text-[#36D6E7] hover:border-[#36D6E7]/50 transition-colors"
+              className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-wider uppercase px-2.5 py-1 rounded-lg bg-[#05030e] border border-[#2a2358] text-[#9a97b8] hover:text-[#9d98fb] hover:border-[#9d98fb]/50 transition-colors"
             >
-              <Radio className="w-3 h-3 text-[#36D6E7]" />
+              <Radio className="w-3 h-3 text-[#9d98fb]" />
               <span>{chip.label}</span>
-              <ArrowUpRight className="w-3 h-3 text-[#565C72]" />
+              <ArrowUpRight className="w-3 h-3 text-[#5c5880]" />
             </button>
           ))}
         </div>

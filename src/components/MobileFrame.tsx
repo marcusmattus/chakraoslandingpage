@@ -53,7 +53,7 @@ export const MobileFrame: React.FC<MobileFrameProps> = ({
 }) => {
   // Tabs config
   const tabs = [
-    { key: 'body', label: 'Body', icon: Activity, color: '#36D6E7' },
+    { key: 'body', label: 'Body', icon: Activity, color: '#9d98fb' },
     { key: 'journal', label: 'Journal', icon: PenTool, color: '#E8B23D' },
     { key: 'coach', label: 'Coach', icon: MessageSquareCode, color: '#3DDC97' },
     { key: 'sound', label: 'Sound', icon: Radio, color: '#A56BFF' },
@@ -61,25 +61,25 @@ export const MobileFrame: React.FC<MobileFrameProps> = ({
   ] as const;
 
   return (
-    <div className="relative mx-auto w-full max-w-[390px] h-[780px] bg-[#0A0E18] rounded-[48px] border-[10px] border-[#111726] shadow-[0_0_60px_rgba(10,14,24,0.9),0_20px_40px_rgba(0,0,0,0.8)] overflow-hidden flex flex-col select-none">
+    <div className="relative mx-auto w-full max-w-[390px] h-[780px] bg-[#05030e] rounded-[48px] border-[10px] border-[#0d0a1f] shadow-[0_0_60px_rgba(10,14,24,0.9),0_20px_40px_rgba(0,0,0,0.8)] overflow-hidden flex flex-col select-none">
       {/* Top Mobile Notch & Status Bar */}
-      <div className="px-7 pt-3 pb-2 flex items-center justify-between text-[#8A90A6] font-mono text-[11px] bg-[#0A0E18] border-b border-[#1E2535]/50 z-20">
-        <span className="font-bold text-[#E9ECF5]">9:41</span>
+      <div className="px-7 pt-3 pb-2 flex items-center justify-between text-[#9a97b8] font-mono text-[11px] bg-[#05030e] border-b border-[#1d1840]/50 z-20">
+        <span className="font-bold text-[#ecebff]">9:41</span>
 
         {/* Dynamic Island Notch */}
-        <div className="w-24 h-4 bg-[#070A12] rounded-full border border-[#1E2535] flex items-center justify-center gap-1.5">
-          <div className="w-2 h-2 rounded-full bg-[#36D6E7] animate-pulse" />
-          <span className="text-[8px] tracking-wider text-[#565C72]">chakraOS</span>
+        <div className="w-24 h-4 bg-[#030209] rounded-full border border-[#1d1840] flex items-center justify-center gap-1.5">
+          <div className="w-2 h-2 rounded-full bg-[#9d98fb] animate-pulse" />
+          <span className="text-[8px] tracking-wider text-[#5c5880]">chakraOS</span>
         </div>
 
         <div className="flex items-center gap-2">
-          <Wifi className="w-3 h-3 text-[#8A90A6]" />
-          <Battery className="w-3.5 h-3.5 text-[#8A90A6]" />
+          <Wifi className="w-3 h-3 text-[#9a97b8]" />
+          <Battery className="w-3.5 h-3.5 text-[#9a97b8]" />
         </div>
       </div>
 
       {/* Main Screen Content Viewport */}
-      <div className="flex-1 relative overflow-hidden bg-[#0A0E18]">
+      <div className="flex-1 relative overflow-hidden bg-[#05030e]">
         {activeTab === 'body' && (
           <BodyScreen
             chakras={chakras}
@@ -139,7 +139,7 @@ export const MobileFrame: React.FC<MobileFrameProps> = ({
       </div>
 
       {/* Bottom Navigation Tabs with Accent Highlights */}
-      <div className="absolute bottom-0 left-0 right-0 h-20 bg-[#0E1420]/95 backdrop-blur-md border-t border-[#1E2535] px-3 pt-2 pb-5 flex items-center justify-around z-30">
+      <div className="absolute bottom-0 left-0 right-0 h-20 bg-[#09071a]/95 backdrop-blur-md border-t border-[#1d1840] px-3 pt-2 pb-5 flex items-center justify-around z-30">
         {tabs.map((tab) => {
           const IconComponent = tab.icon;
           const isActive = activeTab === tab.key;
@@ -160,13 +160,13 @@ export const MobileFrame: React.FC<MobileFrameProps> = ({
               >
                 <IconComponent
                   className="w-5 h-5 transition-colors"
-                  style={{ color: isActive ? tab.color : '#8A90A6' }}
+                  style={{ color: isActive ? tab.color : '#9a97b8' }}
                 />
               </div>
 
               <span
                 className="font-mono text-[9px] tracking-wider uppercase mt-0.5 font-medium"
-                style={{ color: isActive ? tab.color : '#8A90A6' }}
+                style={{ color: isActive ? tab.color : '#9a97b8' }}
               >
                 {tab.label}
               </span>
