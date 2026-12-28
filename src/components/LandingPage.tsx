@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { MobileFrame } from './MobileFrame';
 import { EnergyOrb, OrbSwatches, OrbCaption } from './EnergyOrb';
 import { ChakraNode, JournalEntry, UserProfile, AgentObservation } from '../types';
+import { isShopConfigured } from '../shop/config';
 import { Sparkles, ArrowRight, Check, Radio, PenTool, Shield, Cpu, Activity, Heart, Eye } from 'lucide-react';
 
 interface LandingPageProps {
@@ -75,6 +76,11 @@ export const LandingPage: React.FC<LandingPageProps> = (props) => {
         </div>
 
         <div className="flex items-center gap-3">
+          {isShopConfigured && (
+            <a href="/shop/" className="label px-2 py-2.5 text-[#ecebff] hover:opacity-80 transition-opacity">
+              Shop
+            </a>
+          )}
           <button
             onClick={props.onOpenFullScreenApp}
             className="label px-4 py-2.5 rounded-full border border-[#ecebff]/15 text-[#ecebff] hover:opacity-80 transition-opacity"
@@ -493,6 +499,9 @@ export const LandingPage: React.FC<LandingPageProps> = (props) => {
         </div>
 
         <nav className="flex items-center gap-5">
+          {isShopConfigured && (
+            <a href="/shop/" className="hover:text-[#ecebff] transition-colors">SHOP</a>
+          )}
           <a href="/terms/" className="hover:text-[#ecebff] transition-colors">TERMS OF USE</a>
           <a href="/privacy/" className="hover:text-[#ecebff] transition-colors">PRIVACY POLICY</a>
           <a href="https://animatedwebs.com/templates/threeui-energy-orb?ref=credit" className="hover:text-[#ecebff] transition-colors">
