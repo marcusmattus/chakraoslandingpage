@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Privacy Policy · chakraOS</title>
-  <meta name="description" content="How chakraOS handles your data: your journal and hand tracking stay on your device, and we collect only what we need for your account and subscription." />
+  <meta name="description" content="How chakraOS handles your data: your journal stays on your device unless you turn on an AI feature, and we collect only what we need for your account and subscription." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -24,34 +24,41 @@
   <main>
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 27, 2026</p>
+    <p class="updated">Last updated: December 28, 2026</p>
 
     <p>This Privacy Policy explains how chakraOS ("chakraOS", "we", "us" or "our") collects, uses and shares information when you use the chakraOS mobile application (the "App") and the chakraOS website (together, the "Service").</p>
 
     <div class="callout">
-      <p><strong>The short version:</strong> your journal and your hand-tracking camera feed stay on your device. We collect only what we need to run your account and your subscription. We do not sell your personal information and we do not use it for advertising.</p>
+      <p><strong>The short version:</strong> your journal stays on your device. Its text leaves your device only if you turn on AI readings or message the coach, and then only to write the reading or reply you asked for. We collect only what we need to run your account and your subscription. We do not sell your personal information and we do not use it for advertising.</p>
     </div>
 
     <h2>1. Information that stays on your device</h2>
     <h3>Journal</h3>
-    <p>Journal entries, intentions and the "field" readings derived from them are stored and processed locally on your device. We do not receive or store the contents of your journal on our servers.</p>
-    <h3>Mudra hand tracking (camera)</h3>
-    <p>When you use mudra practice, the App asks for camera access. Camera frames are analyzed in real time on your device to detect hand positions. Frames are not recorded, saved or sent to us or anyone else. You can turn off camera access at any time in your device's Settings; other features keep working.</p>
+    <p>Journal entries, intentions, your listening history and the "field" readings derived from them are stored on your device. We do not store the contents of your journal on our servers. The text of an entry is sent off your device only if you turn on AI readings (see section 2).</p>
+    <h3>Voice notes (microphone)</h3>
+    <p>When you speak a journal note, the App asks for access to the microphone and to speech recognition. Your speech is turned into text on your device where your device supports that. Where it does not, your device's own speech service (Apple's on iPhone, Google's on Android) processes the audio to return the text, under that company's privacy policy. chakraOS does not record, keep or receive the audio: only the text is saved, on your device. You can turn off microphone access at any time in your device's Settings; other features keep working.</p>
     <p>Because this data stays on your device, it is included in your device backups (such as iCloud Backup) according to your own device settings, and it is deleted when you delete the App.</p>
 
     <h2>2. Information we collect</h2>
     <h3>Account information</h3>
     <p>When you create an account we collect:</p>
     <ul>
-      <li><strong>Email sign-up:</strong> your email address and a securely hashed password.</li>
+      <li><strong>Email sign-up:</strong> your email address, the name you enter and a securely hashed password.</li>
       <li><strong>Sign in with Apple:</strong> a unique user identifier from Apple and, if you choose to share them, your name and email address. If you use Apple's "Hide My Email", we receive a private relay address.</li>
       <li><strong>Sign in with Google:</strong> a unique user identifier, your name, email address and profile picture URL as provided by Google.</li>
     </ul>
-    <p>Account authentication is provided by Supabase, which stores this information on our behalf.</p>
+    <p>Account authentication is provided by Clerk, which stores this information on our behalf.</p>
     <h3>Subscription information</h3>
-    <p>When you start a trial or subscribe, Apple processes your payment. We do not receive your payment card details. We use RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous App user ID linked to your account, your purchase history (product, price, dates, renewal and trial status) and basic device information such as device model, OS version, App version, country and language.</p>
+    <p>When you start a trial or subscribe in the App, Apple or Google processes your payment. We do not receive your payment card details. We use RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous App user ID linked to your account, your purchase history (product, price, dates, renewal and trial status) and basic device information such as device model, OS version, App version, country and language.</p>
+    <p>Where we offer it, you can instead subscribe by card on a web page. Stripe processes that payment and receives your name, email address, payment details and billing country. We do not receive your full card number. We receive a record of your subscription (plan, status and renewal dates) and store a Stripe customer ID with your account.</p>
+    <h3>Welcome kit orders</h3>
+    <p>If you claim a welcome kit, Stripe collects the name and delivery address you enter, and we use them to post the kit to you.</p>
+    <h3>AI readings and the coach (optional)</h3>
+    <p>AI readings are off until you turn them on. When they are on, the text of a journal entry (never audio) is sent through our server to Anthropic, which provides the Claude AI model, to write the reading. When you message the coach, your messages are sent to Anthropic in the same way, and Anthropic keeps the conversation so that the coach can follow it. We do not store this text on our servers. Under Anthropic's terms for business customers, it is not used to train its models. You can turn AI readings off at any time in the App under Settings › Privacy and data.</p>
+    <p>If you report an AI reading as wrong or offensive, we receive the reading you reported and your account ID, not the text of your entry.</p>
     <h3>Technical information</h3>
     <p>Like most online services, our service providers may automatically log technical information when the App connects to them, such as IP address, device type, operating system and timestamps, for security and reliability.</p>
+    <p>Released versions of the App also send performance measurements to Expo, such as how long the App takes to start and how long a screen takes to become usable, with basic information such as the App version, device model and operating system version, and the names of the internet hosts the App contacts when it starts. These measurements do not include your journal, your messages or your email address.</p>
     <h3>Website</h3>
     <p>If you join our waitlist or contact us through the website, we collect the email address and any message you send. The website does not use advertising trackers.</p>
     <h3>Support</h3>
@@ -68,7 +75,7 @@
     <p>We do not sell your personal information, share it for cross-context behavioral advertising, or use it to build advertising profiles. We do not track you across other companies' apps or websites.</p>
 
     <h2>4. Legal bases (EEA, UK and Switzerland)</h2>
-    <p>Where the GDPR or similar laws apply, we process personal data on these bases: <strong>performance of a contract</strong> (providing your account and subscription), <strong>legitimate interests</strong> (keeping the Service secure and improving it, in ways that do not override your rights), <strong>legal obligation</strong>, and <strong>consent</strong> where we ask for it (for example camera access, which you can withdraw at any time in Settings).</p>
+    <p>Where the GDPR or similar laws apply, we process personal data on these bases: <strong>performance of a contract</strong> (providing your account and subscription), <strong>legitimate interests</strong> (keeping the Service secure and improving it, in ways that do not override your rights), <strong>legal obligation</strong>, and <strong>consent</strong> where we ask for it (for example microphone access and AI readings, which you can turn off at any time).</p>
 
     <h2>5. Who we share information with</h2>
     <p>We share information only with service providers that help us run the Service, under contracts that limit their use of it:</p>
@@ -77,9 +84,12 @@
         <thead><tr><th>Provider</th><th>Purpose</th><th>Data</th></tr></thead>
         <tbody>
           <tr><td>Apple</td><td>App distribution, payments, Sign in with Apple</td><td>Purchase and sign-in data, under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a></td></tr>
-          <tr><td>Google</td><td>Google Sign-In</td><td>Sign-in data, under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a></td></tr>
-          <tr><td>Supabase</td><td>Account authentication and storage</td><td>Account information, technical logs</td></tr>
+          <tr><td>Google</td><td>Google Sign-In, and app distribution and payments on Google Play</td><td>Purchase and sign-in data, under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a></td></tr>
+          <tr><td>Clerk</td><td>Account authentication</td><td>Account information, technical logs</td></tr>
           <tr><td>RevenueCat</td><td>Subscription management</td><td>App user ID, purchase history, device information</td></tr>
+          <tr><td>Stripe</td><td>Card payments and welcome kit orders</td><td>Name, email address, payment details, delivery address</td></tr>
+          <tr><td>Anthropic</td><td>AI readings and the coach, only if you use them</td><td>The journal text or coach messages you send</td></tr>
+          <tr><td>Expo</td><td>Hosting our server, and App performance measurements</td><td>Technical logs, performance measurements</td></tr>
         </tbody>
       </table>
     </div>
@@ -90,7 +100,8 @@
 
     <h2>7. How long we keep information</h2>
     <ul>
-      <li><strong>Account information:</strong> for as long as your account is active. When you delete your account, we delete it within 30 days, except where we must keep it longer by law.</li>
+      <li><strong>Account information:</strong> for as long as your account is active. When you delete your account in the App it is deleted straight away; when you ask us by email, within 30 days. We keep it longer only where the law requires.</li>
+      <li><strong>Text sent to AI features:</strong> we do not keep it on our servers. Anthropic keeps what it processes under its own terms, including coach conversations.</li>
       <li><strong>Subscription records:</strong> as long as needed to provide your subscription and meet tax and accounting obligations.</li>
       <li><strong>Technical logs:</strong> for a limited period for security and debugging.</li>
       <li><strong>On-device data:</strong> stays on your device until you delete it or the App.</li>
@@ -98,8 +109,10 @@
 
     <h2>8. Your choices and rights</h2>
     <ul>
-      <li><strong>Delete your account:</strong> in the App's settings, or by emailing us. This deletes your account information from our systems. It does not cancel an App Store subscription; manage that in your device's Settings → [your name] → Subscriptions.</li>
-      <li><strong>Camera:</strong> turn camera access on or off at any time in your device's Settings.</li>
+      <li><strong>Delete your account:</strong> in the App (You › Delete account), or by emailing us. <a href="/delete-account/">How to delete your account</a> explains the steps and what is kept. Deleting your account does not cancel an App Store or Google Play subscription; manage that in your store account's subscription settings. A subscription paid by card is cancelled when you delete your account in the App.</li>
+      <li><strong>Export or erase your data:</strong> in the App under Settings › Privacy and data.</li>
+      <li><strong>AI readings:</strong> turn them on or off at any time under Settings › Privacy and data.</li>
+      <li><strong>Microphone:</strong> turn microphone and speech recognition access on or off at any time in your device's Settings.</li>
       <li><strong>Access, correction, deletion, portability and objection:</strong> depending on where you live (including under the GDPR, UK GDPR and California law), you may have the right to access, correct, delete or receive a copy of your personal information, to restrict or object to certain processing, and to withdraw consent. Email us to make a request. We will not discriminate against you for exercising your rights.</li>
       <li><strong>Complaints:</strong> you may also lodge a complaint with your local data protection authority.</li>
     </ul>
@@ -111,7 +124,7 @@
     <p>The Service is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has given us personal information, contact us and we will delete it.</p>
 
     <h2>11. Health information</h2>
-    <p>chakraOS is a reflective wellbeing tool, not a medical service, and does not request medical or health records. Journal content you write stays on your device as described in section 1.</p>
+    <p>chakraOS is a reflective wellbeing tool, not a medical service, and does not request medical or health records. Journal content you write stays on your device as described in section 1, unless you choose to use an AI feature as described in section 2.</p>
 
     <h2>12. Changes to this Policy</h2>
     <p>We may update this Policy from time to time. If we make material changes, we will update the date above and, where appropriate, notify you in the App.</p>
@@ -123,7 +136,7 @@
   <footer>
     <div class="inner">
       <span>© 2026 chakraOS</span>
-      <span><a href="/">Home</a><a href="/terms/">Terms of Use</a><a href="/privacy/">Privacy Policy</a></span>
+      <span><a href="/">Home</a><a href="/terms/">Terms of Use</a><a href="/privacy/">Privacy Policy</a><a href="/delete-account/">Delete account</a></span>
     </div>
   </footer>
 </body>
